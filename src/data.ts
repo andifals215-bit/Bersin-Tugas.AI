@@ -14,7 +14,6 @@ export const TASK_CATEGORIES: TaskCategory[] = [
   { id: 'coding', name: 'Programming & Coding', description: 'Web, Mobile, Python, Java, SQL, Machine Learning', pricePerUnit: 70000, unit: 'fitur / program', icon: '💻', popular: true },
   { id: 'essay', name: 'Laporan & Essay', description: 'Analisis akademis, laporan magang, review jurnal', pricePerUnit: 15000, unit: 'halaman', icon: '📝' },
   { id: 'ppt', name: 'Slide Presentasi PPT', description: 'Desain PowerPoint/Canva premium, interaktif & estetik', pricePerUnit: 10000, unit: 'slide', icon: '📊' },
-  { id: 'skripsi', name: 'Olah Data & Metode', description: 'SPSS, R-Studio, analisis kuesioner, bab pembahasan', pricePerUnit: 120000, unit: 'analisis', icon: '🔬', popular: true },
   { id: 'desain', name: 'Desain Grafis / CAD', description: 'Poster, infografis, gambar teknik 2D/3D', pricePerUnit: 45000, unit: 'karya', icon: '🎨' },
   { id: 'matematika', name: 'Eksakta / Berhitung', description: 'Matematika, Fisika, Akuntansi, Kimia, Ekonomi', pricePerUnit: 25000, unit: 'nomor', icon: '📐' }
 ];
